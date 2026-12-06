@@ -1,1 +1,1 @@
-export const LAST_SYNC = 1796504401;
+export const LAST_SYNC = 1796576401;
